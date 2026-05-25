@@ -232,3 +232,5 @@ DOCKER-MAC.md / DOCKER-LINUX.md  # 分平台详细指南
 - 本项目为前端 + 简单 PHP 后端的对话 UI，AI 能力依赖外部 API。
 - 使用第三方 API 时请遵守其服务条款与用量限制；
 
+Contributor @MSTAT-Lseng
+
